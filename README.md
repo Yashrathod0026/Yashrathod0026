@@ -76,9 +76,10 @@ An AI-powered educational platform designed to support students and teachers in 
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Yashrathod0026&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Yashrathod0026\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yashrathod0026&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashrathod0026\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yashrathod0026&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashrathod0026&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+</p>
 
 
 ## 🌐 Connect With Me
