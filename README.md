@@ -76,10 +76,9 @@ An AI-powered educational platform designed to support students and teachers in 
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yashrathod0026&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Yashrathod0026&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashrathod0026&layout=compact&theme=tokyonight)
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Yashrathod0026&layout=compact&theme=tokyonight)
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yash-rathod-329579395/)
